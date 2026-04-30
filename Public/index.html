@@ -19,12 +19,12 @@
             <form id="musicForm" class="form">
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="titulo">Nome *</label>
-                        <input type="text" id="titulo" name="titulo" placeholder="Digite o título" required>
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite o título" required>
                     </div>
                     <div class="form-group">
-                        <label for="Artist">Artista *</label>
-                        <input type="text" id="Artist" name="Artist" placeholder="Nome do artista" required>
+                        <label for="artista">Artista *</label>
+                        <input type="text" id="artista" name="artista" placeholder="Nome do artista" required>
                     </div>
                 </div>
 
@@ -41,15 +41,15 @@
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="editano">Data da Música *</label>
-                        <input type="date" id="editAno" name="ano" required>
+                        <label for="ano_lancamento">Data da Música *</label>
+                        <input type="date" id="ano_lancamento" name="ano_lancamento" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="url">URL da Música *</label>
-                        <input type="text" id="url" name="url" placeholder="Digite a URL da música" required>
+                        <label for="url_arquivo">URL da Música *</label>
+                        <input type="text" id="url_arquivo" name="url_arquivo" placeholder="Digite a URL da música" required>
                     </div>
                 </div>
 
@@ -101,7 +101,7 @@
                 <button class="modal-close" id="closeModalBtn">&times;</button>
             </div>
             <form id="editForm" class="form">
-                <input type="hidden" id="editEventId">
+                <input type="hidden" id="editMusicId">
                 
                 <div class="form-row">
                     <div class="form-group">
@@ -127,14 +127,14 @@
 
                 <div class="form-row">
                     <div class="form-group">
-                        <label for="editAno">Ano de Lançamento *</label>
-                        <input type="number" id="editAno" name="ano" required>
+                        <label for="editAnoLancamento">Ano de Lançamento *</label>
+                        <input type="date" id="editAnoLancamento" name="ano_lancamento" required>
                     </div>
                 </div>
 
                 <div class="form-group full">
-                    <label for="editUrl">URL</label>
-                    <input type="url" id="editUrl" name="url" placeholder="Digite a URL da música">
+                    <label for="editUrlArquivo">URL</label>
+                    <input type="url" id="editUrlArquivo" name="url_arquivo" placeholder="Digite a URL da música">
                 </div>
 
                 <div class="modal-buttons">

@@ -41,12 +41,22 @@ exports.getById = async (req, res) => {
 exports.create = async (req, res) => {
     const { nome, artista, album, genero, ano_lancamento, url_arquivo } = req.body;
 
-    if (!nome || !artista || !album || !genero || !ano_lancamento || !url_arquivo) {
-        return res.status(400).json({ error: 'Todos os campos são obrigatórios' });
+    // Definir campos opcionais como null se vazios
+    const data = {
+        nome,
+        artista,
+        album: album || null,
+        genero: genero || null,
+        ano_lancamento,
+        url_arquivo
+    };
+
+    if (!nome || !artista || !ano_lancamento || !url_arquivo) {
+        return res.status(400).json({ error: 'Nome, artista, ano de lançamento e URL do arquivo são obrigatórios' });
     }
 
     try {
-        const novaMusica = await musicaModel.createMusica({ nome, artista, album, genero, ano_lancamento, url_arquivo });
+        const novaMusica = await musicaModel.createMusica(data);
         res.status(201).json(novaMusica);
     } catch (error) {
         console.error('Erro ao criar música:', error);
