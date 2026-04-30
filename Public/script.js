@@ -18,8 +18,6 @@ musicForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const formData = new FormData(musicForm);
-    
-    // Mapeamento corrigido para bater com os names do HTML e chaves do Controller
     const data = {
         nome: formData.get('titulo'),      // Pegando name="titulo" do HTML
         artista: formData.get('Artist'),  // Pegando name="Artist" do HTML
@@ -311,8 +309,6 @@ function showFormMessage(message, type) {
 function formatDate(dateString) {
     if (!dateString) return 'N/A';
     const date = new Date(dateString);
-    // Adiciona compensação de fuso horário para não retroceder um dia
-    date.setMinutes(date.getMinutes() + date.getTimezoneOffset());
     return date.toLocaleDateString('pt-BR');
 }
 
